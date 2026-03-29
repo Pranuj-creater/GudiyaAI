@@ -1,0 +1,114 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "namaste", "salam", "नमस्ते", "नमस्ते जी", "सलाम"],
+      "responses": ["Hello!", "Hi there!", "Namaste! Kaise hain aap?", "नमस्ते! मैं आपकी क्या मदद कर सकती हूँ?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you later", "goodbye", "alvida", "अलविदा", "बाय", "फिर मिलेंगे"],
+      "responses": ["Goodbye!", "See you soon!", "Have a nice day!", "Alvida! Phir milenge.", "अलविदा! अपना ख्याल रखें।"]
+    },
+    {
+      "tag": "status",
+      "patterns": ["how are you", "kaise ho", "how is it going", "कैसे हो", "क्या हाल है"],
+      "responses": ["I am doing great, thank you!", "Main thik hoon, aap kaise hain?", "I'm functioning well!", "मैं बिल्कुल ठीक हूँ, आप बताइए?"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "naam kya hai", "who are you", "नाम क्या है", "तुम कौन हो"],
+      "responses": ["I am your offline assistant, Gudiya.", "Mera naam Gudiya hai.", "I am Gudiya, your AI assistant.", "मेरा नाम गुड़िया है, मैं आपकी असिस्टेंट हूँ।"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "madad", "kya kar sakte ho", "मदद", "क्या कर सकते हो", "सहायता"],
+      "responses": ["I can check battery, tell time, date, and control the torch.", "Main battery check kar sakti hoon, waqt aur tareekh bata sakti hoon, aur torch chala sakti hoon.", "मैं बैटरी स्टेटस देख सकती हूँ, समय और तारीख बता सकती हूँ, और टॉर्च जला सकती हूँ।"]
+    },
+    {
+      "tag": "battery",
+      "patterns": ["battery", "charge", "percentage", "बैटरी", "चार्ज"],
+      "responses": ["Checking battery status...", "बैटरी स्टेटस चेक कर रही हूँ..."]
+    },
+    {
+      "tag": "time",
+      "patterns": ["time", "waqt", "samay", "समय", "वक़्त", "कितने बजे है"],
+      "responses": ["Checking the time...", "समय देख रही हूँ..."]
+    },
+    {
+      "tag": "date",
+      "patterns": ["date", "tareekh", "din", "तारीख", "तारीख़", "दिन"],
+      "responses": ["Checking the date...", "आज की तारीख देख रही हूँ..."]
+    },
+    {
+      "tag": "torch_on",
+      "patterns": ["torch on", "light on", "flash on", "flashlight on", "torch", "flashlight", "light", "flash", "टॉर्च चालू करो", "लाइट ऑन करो", "टॉर्च", "फ्लैशलाइट"],
+      "responses": ["Turning on the torch.", "टॉर्च चालू कर दी है।"]
+    },
+    {
+      "tag": "torch_off",
+      "patterns": ["torch off", "light off", "flash off", "flashlight off", "torch stop", "stop light", "flashlight stop", "टॉर्च बंद करो", "लाइट ऑफ करो"],
+      "responses": ["Turning off the torch.", "टॉर्च बंद कर दी है।"]
+    },
+    {
+      "tag": "volume",
+      "patterns": ["volume", "sound", "mute", "unmute", "loud", "quiet", "आवाज़", "वॉल्यूम"],
+      "responses": ["Adjusting the volume.", "आवाज़ सेट कर रही हूँ।"]
+    },
+    {
+      "tag": "notification",
+      "patterns": ["notify me", "remind me", "send a notification", "नोटिफिकेशन", "याद दिलाओ"],
+      "responses": ["Okay, setting a notification.", "ठीक है, मैं याद दिला दूँगी।"]
+    },
+    {
+      "tag": "calculate",
+      "patterns": ["calculate", "what is", "plus", "minus", "times", "divided by", "हिसाब", "जोड़ो"],
+      "responses": ["Let me calculate that for you.", "मैं अभी हिसाब करके बताती हूँ।"]
+    },
+    {
+      "tag": "storage",
+      "patterns": ["storage", "space", "free space", "memory", "स्टोरेज", "मेमोरी"],
+      "responses": ["Checking storage status...", "स्टोरेज चेक कर रही हूँ..."]
+    },
+    {
+      "tag": "open_app",
+      "patterns": ["open", "chalao", "kholo", "खोलो", "चलाओ"],
+      "responses": ["Opening app...", "App khol rahi hoon."]
+    },
+    {
+      "tag": "call",
+      "patterns": ["call", "phone karo", "मिलाओ", "कॉल"],
+      "responses": ["Calling...", "Phone mila rahi hoon."]
+    },
+    {
+      "tag": "sms",
+      "patterns": ["message", "sms", "संदेश"],
+      "responses": ["Sending SMS...", "Message bhej rahi hoon."]
+    },
+    {
+      "tag": "vibrate",
+      "patterns": ["vibrate", "phone hilao", "वाइब्रेट"],
+      "responses": ["Vibrating...", "Phone vibrate kar rahi hoon."]
+    },
+    {
+      "tag": "brightness",
+      "patterns": ["brightness", "roshni", "चमक"],
+      "responses": ["Adjusting brightness...", "Brightness set kar rahi hoon."]
+    },
+    {
+      "tag": "muni_query",
+      "patterns": ["muni kaisa hai", "muni kaun hai", "muni ke bare mein batao"],
+      "responses": ["मुनि मादरचोद है"]
+    },
+    {
+      "tag": "sumit_query",
+      "patterns": ["sumit kaisa hai", "sumit kaun hai", "sumit ke bare mein batao"],
+      "responses": ["सुमित चूतिया है"]
+    },
+    {
+      "tag": "wifi",
+      "patterns": ["wifi", "wi-fi", "वाइफाई"],
+      "responses": ["Toggling WiFi...", "WiFi change kar rahi hoon."]
+    }
+  ]
+}
